@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="assets/terminal.svg" width="100%" alt="Terminal: Hamroz Gavharov, software engineer, applied AI × cybersecurity">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Hamroz Gavharov, software engineer in Berlin">
+</picture>
+
+<br>
 
 <a href="https://www.linkedin.com/in/hamroz-gavharov/"><img src="https://img.shields.io/badge/LinkedIn-hamroz--gavharov-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:hamroz.gavharov@gmail.com"><img src="https://img.shields.io/badge/Email-hamroz.gavharov%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
@@ -9,53 +15,81 @@
 
 </div>
 
-I build software with AI agents every day, and I care about what happens when those agents touch real systems.
-MSc in Applied Cybersecurity (Erasmus Mundus CyberMACS, Berlin + Istanbul). My thesis made an LLM turn
-analyst questions into **safe** Elasticsearch queries. Before that: sole full-stack engineer for a US franchise group, where I
-shipped a platform to 30+ production sites, the release pipeline behind it, and the self-hosted agent stack I worked with.
+<br>
 
-## ⚡ The agent stack I actually run
+### About
 
-```yaml
-# ~/.config/hamroz/agents.yaml
-coding:       [claude-code, codex, opencode → openrouter, cursor-agent]
-claude_code:  [custom skills, pre-tool hooks, MCP servers]
-self_hosted:  [paperclip, hermes-agent, ollama, open-webui]  # hardened Docker + Caddy
-building:     [multi-agent orchestration, RAG, n8n AI nodes, LLM observability]
-red_team:     [promptfoo, garak, PyRIT, Inspect]
-guardrails:   remote actions → allowlisted, audited SSH gateway. never raw shell.
-rule:         "agents do the typing; I own the design, the tests, the blast radius"
-```
+I'm a software engineer who likes taking an idea all the way to something people use.
+Most of my work sits where AI, full-stack development and security meet: building products
+around AI, shipping them reliably, and making sure they are safe to run.
 
-## 🧪 Things I've built
+<br>
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| **[PayFix](https://github.com/hamroz/payfix)** · [live](https://payfix-mu.vercel.app) | Colosseum hackathon (team of 3). Turns wrong USDC payments on Solana into one shared settlement link: claim-once signatures, double-entry ledger in exact token units. Built with AI coding agents under milestone acceptance gates. | Next.js 16 · TypeScript · Solana |
-| **[ES-NL2DSL](https://github.com/hamroz/es-nl2dsl)** | MSc thesis. Natural language → Elasticsearch DSL for SOC threat hunting. Execution F1 **0.91** over 12 SOC scenarios; blocks **97.2%** of adversarial prompts at 3.1% false positives, across OpenAI, Anthropic, Gemini and local Ollama. | Python · LLMs · Elasticsearch |
-| **[EasyControl](https://github.com/hamroz/easy-control)** | Control your Mac with hand gestures. Apple Vision hand landmarks feed my own Core ML pose classifier (**94.3%** on people it has never seen). Fully on-device, no frames stored. | Swift · Vision · Core ML |
-| **[Mac Tools](https://github.com/hamroz/mac-tools)** | Menu-bar toolkit, including a live gauge for how much of my **Claude** and **Codex** limits is left. Local-first. | Swift · SwiftUI |
-| **[Easy Learn](https://github.com/hamroz/easy-learn)** | Type a topic, get an AI-designed course: editable outline, per-topic visual identity, long-form lessons with interactive widgets. | Next.js · Postgres · LLM agents |
-| **[moodle_stripe_payment](https://github.com/hamroz/moodle_stripe_payment)** | Stripe gateway for Moodle. Its big brother, a private cohort-subscription plugin, has sold access to 200+ buyers. | PHP · Stripe |
+### What I work on
 
-## 🛡️ Security work
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Applied AI</strong><br>
+      <sub>Agents, assistants and AI features that do real work inside real products.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Full-stack products</strong><br>
+      <sub>Web and native apps, from the first sketch to production.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Security</strong><br>
+      <sub>Building things that hold up, and testing the ones that might not.</sub>
+    </td>
+  </tr>
+</table>
 
-- **AI security:** LLM red-teaming and evals; an LLM-assisted phishing-simulation platform (GoPhish + GPT, Claude, Llama 3.1) at SecureWay, a PCI QSA firm, where I also supported PCI DSS v4 audits.
-- **Blue team:** Wazuh + Elastic SOC lab, detection rules mapped to MITRE ATT&CK, triage write-ups.
-- **Red team:** internal Active Directory pentest (LLMNR poisoning, SMB relay, Kerberoasting, pass-the-hash) with a NIST SP 800-115 report. CTFs, OSCP/OSWP in progress.
+<br>
 
-## 🧱 Engineering
+### Selected projects
 
-- **Fleet release pipeline:** self-hosted update channel that rejects anything failing a SHA-256 check, staged rollouts (staging → 3 canaries → batches of 10, halt on first failure) across 30+ sites.
-- **Ops gateway:** SSH/CLI gateway with a command allowlist, automatic DB snapshots before any write, and an audit log. My agents use it too.
-- **Health-gated staging CI/CD** across 7 services for a pricing platform: GitHub Actions, Docker Compose, preflight checks, deploy lock, graceful nginx reloads.
-- **Campus face-recognition checkpoint** (BSc thesis): Django + React, deployed at the University of Central Asia.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hamroz/payfix"><strong>PayFix</strong></a><br>
+      <sub>Fixing mistaken crypto payments with one shared settlement link.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hamroz/es-nl2dsl"><strong>ES-NL2DSL</strong></a><br>
+      <sub>Ask security data questions in plain language, get safe search queries back.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hamroz/easy-control"><strong>EasyControl</strong></a><br>
+      <sub>Control your Mac with hand gestures, fully on-device.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hamroz/easy-learn"><strong>Easy Learn</strong></a><br>
+      <sub>Type a topic, get a calm, interactive course built for you.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hamroz/mac-tools"><strong>Mac Tools</strong></a><br>
+      <sub>A small, local-first menu-bar toolkit for everyday work.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/hamroz/moodle_stripe_payment"><strong>Moodle Stripe Payment</strong></a><br>
+      <sub>Simple paid enrolment for online courses.</sub>
+    </td>
+  </tr>
+</table>
 
-## 🧰 Toolbox
+<br>
+
+### Toolbox
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,python,fastapi,django,swift,go,rust,php,postgres,redis,mongodb&perline=14" alt="Languages and frameworks"><br>
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,aws,cloudflare,githubactions,linux,bash,elasticsearch,grafana,prometheus,kafka,pytorch&perline=14" alt="Infrastructure and data">
 </p>
 
-<sub>Most of my client work lives in private repos.</sub>
+<br>
+
+<p align="center"><sub>Most of my client work lives in private repos. Happy to talk about it.</sub></p>
