@@ -3,15 +3,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Hamroz Gavharov, software engineer in Berlin">
+  <img src="assets/banner-light.svg" width="100%" alt="Software engineer in Berlin. I build useful products with AI, end to end, and keep them secure.">
 </picture>
 
 <br>
 
-<a href="https://www.linkedin.com/in/hamroz-gavharov/"><img src="https://img.shields.io/badge/LinkedIn-hamroz--gavharov-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:hamroz.gavharov@gmail.com"><img src="https://img.shields.io/badge/Email-hamroz.gavharov%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-<img src="https://img.shields.io/badge/Berlin-open%20to%20roles-34d399?style=flat-square" alt="Berlin, open to roles">
-<a href="https://www.credly.com/badges/c0df4b24-98a9-4e90-a693-40f28532676b/public_url"><img src="https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="CCNA"></a>
+<a href="https://www.linkedin.com/in/hamroz-gavharov/"><img src="https://img.shields.io/badge/LinkedIn-hamroz--gavharov-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 </div>
 
@@ -92,4 +90,5 @@ around AI, shipping them reliably, and making sure they are safe to run.
 
 <br>
 
-<p align="center"><sub>Most of my client work lives in private repos. Happy to talk about it.</sub></p>
+<p align="center"><sub>Most of my client work lives in private repos. Happy to talk about it.<br>
+Also <a href="https://www.credly.com/badges/c0df4b24-98a9-4e90-a693-40f28532676b/public_url">Cisco CCNA</a> certified, so I'm comfortable down to the network layer.</sub></p>
